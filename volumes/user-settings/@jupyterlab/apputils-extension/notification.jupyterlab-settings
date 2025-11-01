@@ -1,0 +1,10 @@
+{
+    // お知らせ
+    // @jupyterlab/apputils-extension:notification
+    // 通知設定
+    // *******************************************
+
+    // Jupyter公式ニュースを取得
+    // Jupyter ニュースフィードからニュースを取得するかどうか。Always (`true`) の場合、ウェブサイトにリクエストを送信します。
+    "fetchNews": "false"
+}
