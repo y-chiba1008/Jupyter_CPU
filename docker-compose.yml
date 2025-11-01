@@ -11,6 +11,6 @@ services:
       # kaggle.json格納用
       - ./volumes/.kaggle:/home/jovyan/.kaggle:ro
       # 設定ファイル
-      - ./volumes/settings:/home/jovyan/.jupyter/lab/user-settings
+      - ./volumes/user-settings:/home/jovyan/.jupyter/lab/user-settings
     ports:
       - "8888:8888"
