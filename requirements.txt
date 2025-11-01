@@ -1,0 +1,4 @@
+jupyterlab-language-pack-ja-JP
+nbdime
+kaggle
+japanize-matplotlib

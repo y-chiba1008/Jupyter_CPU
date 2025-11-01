@@ -1,0 +1,14 @@
+services:
+  jupyter-lab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: chiba8e3/jupyter-lab:cpu
+    restart: always
+    volumes:
+      # 作業ディレクトリ
+      - ./volumes/work:/home/jovyan/work
+      # kaggle.json格納用
+      - ./volumes/.kaggle:/home/jovyan/.kaggle:ro
+    ports:
+      - "8888:8888"
