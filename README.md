@@ -5,7 +5,7 @@
 - コンテナを起動し、localhost:8888にアクセスする
 - または下記コマンドでtokenを含んだURLを取得してアクセスする
 ```
-docker exec 257477945bda jupyter server list
+docker exec <コンテナID> jupyter server list
 ```
 
 ## Kaggle API
